@@ -25,7 +25,6 @@ htmlcov/
 
 # Environment files and local config
 .env
-.env.*
 .python-version
 
 # Editor and OS files
